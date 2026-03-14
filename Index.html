@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hospital Database Forms</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    margin:40px;
+}
+
+h2{
+    background:#2c3e50;
+    color:white;
+    padding:10px;
+}
+
+form{
+    background:white;
+    padding:20px;
+    margin-bottom:30px;
+    border-radius:8px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+}
+
+input{
+    width:100%;
+    padding:6px;
+    margin-top:4px;
+}
+
+button{
+    margin-top:15px;
+    padding:8px 15px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Hospital Management System</h1>
+
+<!-- Doctor Form -->
+<h2>Doctor Form</h2>
+<form>
+<label>Doctor Number</label>
+<input type="number" name="DocNo">
+
+<label>First Name</label>
+<input type="text" name="DocFirstName">
+
+<label>Last Name</label>
+<input type="text" name="DocLastName">
+
+<label>Phone</label>
+<input type="text" name="DocPhone">
+
+<label>Email</label>
+<input type="email" name="DocEmail">
+
+<label>Specialization</label>
+<input type="text" name="DocSpec">
+
+<label>Department</label>
+<input type="text" name="DocDept">
+
+<button type="submit">Submit Doctor</button>
+</form>
+
+
+<!-- Patient Form -->
+<h2>Patient Form</h2>
+<form>
+
+<label>Patient Number</label>
+<input type="number" name="PatNo">
+
+<label>First Name</label>
+<input type="text" name="PatFirstName">
+
+<label>Last Name</label>
+<input type="text" name="PatLastName">
+
+<label>Street Number</label>
+<input type="text" name="PatStreetN">
+
+<label>City</label>
+<input type="text" name="PatCity">
+
+<label>State</label>
+<input type="text" name="PatState">
+
+<label>ZIP Code</label>
+<input type="text" name="PatZip">
+
+<label>Email</label>
+<input type="email" name="PatEmail">
+
+<button type="submit">Submit Patient</button>
+</form>
+
+
+<!-- Appointment Form -->
+<h2>Appointment Form</h2>
+<form>
+
+<label>Appointment Number</label>
+<input type="number" name="AppNumber">
+
+<label>Appointment Date</label>
+<input type="date" name="AppDate">
+
+<label>Appointment Time</label>
+<input type="time" name="AppTime">
+
+<label>Room Number</label>
+<input type="text" name="AppRoomNo">
+
+<label>Patient Number (PatNo)</label>
+<input type="number" name="PatNo">
+
+<label>Doctor Number (DocNo)</label>
+<input type="number" name="DocNo">
+
+<label>Treatment Number (TreatNo)</label>
+<input type="number" name="TreatNo">
+
+<button type="submit">Submit Appointment</button>
+</form>
+
+
+<!-- Treatment Form -->
+<h2>Treatment Form</h2>
+<form>
+
+<label>Treatment Number</label>
+<input type="number" name="TreatNo">
+
+<label>Treatment Name</label>
+<input type="text" name="TreatName">
+
+<label>Treatment Description</label>
+<input type="text" name="TreatDesc">
+
+<label>Treatment Cost</label>
+<input type="number" step="0.01" name="TreatCost">
+
+<label>Treatment Status</label>
+<input type="text" name="TreatStatus">
+
+<button type="submit">Submit Treatment</button>
+</form>
+
+</body>
+</html>
